@@ -1,0 +1,79 @@
+
+## Problem
+Getting started is a key driver in product adoption. Development and deployment of cloud-native applications rely on many cloud-based resources, to start a Spring project using Spring Cloud Azure libraries, developers need to first go to the Spring Initializr, after that developers also need to write their own code, create resources, configure parameters, debug and deploy applications.In addition, not all Spring Cloud Azure libraries are discoverable from the Spring Initializr .
+So we decide to leverage the opensource projects to customize Spring Initializr for Azure.
+
+## Goal
+
+
+Provide developers with the best user experience, allowing them to select the required dependencies, sample code, resources and the feature to deploy to Azure with one click, and automatically generate development documentation for the selected dependencies and services.
+
+### Target Users
+We target two kinds of users:
+- Users who use the online service just like https://start.spring.io/, in this doc called Users.
+- Users who use the libraries we provide, configure and deploy the service by themself, in this doc called Developers.
+
+### MileStone-01: Spring initlizr dependencies
+
+#### Goal
+Provide an Azure specific initializr service for our spring customers with more features.All microsoft spring customers should target this initializr instead of spring initializr.
+
+#### Features
+- User shall able to visit the initializr by an URL.
+- User shall able to generate, explorer, download and share Code.
+- User shall able to add any library of Spring Cloud Azure as dependency.
+- User shall able to add any library supported by https://start.spring.io/, by default user shall seee a list which Azure ones are on the top.
+- User shall able to see a combination of Spring Boot and Java versions which are supported by Azure.
+- User shall experience a consistent UI style with Azure Portal.
+- Make all other docs link to this Azure initializr instead of Spring initializr.
+- User shall able to use Azure Spring initializr within Visual Studio Code for Java. 
+- The Azure Spring Initializr is configurable.
+  - It can configure to add some default dependencies. 
+  - It can add configurable profile or template.
+  - The UI's theme, the logo's url, position, etc are configurable.
+
+
+#### Non-customer Facing Features
+- Track the usage date: PV, UV, selected options on page: libraries,java versions, spring boot versions etc and show data in BI.
+
+
+### MileStone-02: Configure Sample
+
+#### Goal
+Customers can generate code with pre-defined sample codes.
+
+#### Features
+- Provide sample option for selected dependencies.
+- Generate, explorer, download project with sample codes.
+
+
+
+### MileStone-03: Generate Resource
+
+#### Goal
+Users can generate project with selected resource.
+
+#### Features
+- Provide Resource option for selected sample.
+- Generate, explorer, download project with terraform scripts.
+- Provide readme with steps on running samples.
+
+
+### MileStone-04: Deployment on Azure
+
+#### Goal
+Selected configuration with sample code and resources can run directly on Azure environment.
+
+#### Features
+- Users can generate code to github repo.
+- One key click to deploy samples on Azure/Github.
+
+-----
+
+## Features Backlog
+- The initializr can be integrated into ASC in Portal.
+
+
+## Open Question
+
+
