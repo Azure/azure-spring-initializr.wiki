@@ -1,5 +1,4 @@
 
-
 ## Problem
 Getting started is a key driver in product adoption. Development and deployment of cloud-native applications rely on many cloud-based resources, to start a Spring project using Spring Cloud Azure libraries, developers need to first go to the Spring Initializr, after that developers also need to write their own code, create resources, configure parameters, debug and deploy applications.In addition, not all Spring Cloud Azure libraries are discoverable from the Spring Initializr .
 So we decide to leverage the opensource projects to customize Spring Initializr for Azure.
@@ -10,10 +9,12 @@ Provide an one-stop, feature-rich user experience Spring initializr.
 - Users can generate project with dependencies, documents, sample codes, Azure resources.
 - Users can deploy the project on Azure with one click.
 
-### Target Users
+## Target Users
 We target two kinds of users:
 - Users who use the online service just like https://start.spring.io/.
 - Developers who use the libraries we provide to configure and deploy the service.
+
+## Goals for Users
 
 ### MileStone-01: Spring initlizr dependencies
 
@@ -62,13 +63,14 @@ Users shall able to generate project with selected configuration in github repos
 - Users shall able to generate project to github repository.
 - One key click to deploy samples on Azure/Github.
 
-## Features for Developers
-- The Azure Spring Initializr is configurable.
-  - It can configure to add some default dependencies. 
-  - It can add configurable profile or template.
-  - The UI's theme, the logo's url, position, etc are configurable.
+## Goals for Developers
+- Developers can deploy and access service in their on-premise environment.
+- Developers can customize the Azure Spring Initializr
+  - Developers can configure to add some default dependencies. 
+  - Developers can add configurable profile or template.
+  - Developers can configure the UI's theme, the logo's url, position.
 
-## Non-customer Facing Features
+## Non-customer Facing Goals
 - Track the data usage: 
   - PV
   - UV
@@ -77,12 +79,14 @@ Users shall able to generate project with selected configuration in github repos
 - Show data on BI dashboard.
 - Make all other docs link to this Azure Spring initializr instead of Spring initializr.
 
+
 ## Features Backlog
 - The initializr can be integrated into ASC in Portal.
 
 
 
 ## Open Question
-- Is resource options is related with Samples(Dependencies) or not?
+- Is resource options related with Samples(Dependencies) or not?
+
 
 
