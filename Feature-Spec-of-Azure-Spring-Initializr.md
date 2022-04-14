@@ -5,8 +5,10 @@ So we decide to leverage the opensource projects to customize Spring Initializr 
 
 ## Goal
 
-
-Users shall have an one-stop, feature-rich user experience, users can select the required dependencies, sample codes, resources and the feature to deploy to Azure with one click, and automatically generate development documentation for the selected dependencies and services.
+Provide an one-stop, feature-rich user experience spring initializr.
+- Users can generate project with dependencies, sample codes, resources.
+- Users can deploy the project on Azure with one click.
+- Automatically generate development documentation for the selected dependencies and services.
 
 ### Target Users
 We target two kinds of users:
