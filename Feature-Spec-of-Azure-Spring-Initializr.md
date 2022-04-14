@@ -27,25 +27,15 @@ Provide an Azure specific initializr service for our spring customers with more 
 - User shall experience a consistent UI style with Azure Portal.
 - Make all other docs link to this Azure initializr instead of Spring initializr.
 - User shall able to use Azure Spring initializr within Visual Studio Code for Java. 
-- The Azure Spring Initializr is configurable.
-  - It can configure to add some default dependencies. 
-  - It can add configurable profile or template.
-  - The UI's theme, the logo's url, position, etc are configurable.
 
 
-#### Non-customer Facing Features
-- Track the data usage: 
-  - PV
-  - UV
-  - Selected options on page: dependencies, java versions, spring boot versions 
-  - etc
-- Show data on BI dashboard.
+
 
 
 ### MileStone-02: Configure Sample
 
 #### Goal
-Users can generate code with pre-defined sample codes.
+Users shall able to generate code with pre-defined sample codes.
 
 #### Features
 - User shall able to select archetype of projects.
@@ -57,7 +47,7 @@ Users can generate code with pre-defined sample codes.
 ### MileStone-03: Generate Resource
 
 #### Goal
-Users can generate project with selected resource.
+Users shall able to generate project with selected resource.
 
 #### Features
 - Users can select resources to run samples.
@@ -68,16 +58,29 @@ Users can generate project with selected resource.
 ### MileStone-04: Deployment on Azure
 
 #### Goal
-Selected configuration with sample code and resources can run directly on Azure environment.
+Users shall able to generate project with selected configuration in github repository and run the project with Github Actions.
 
 #### Features
-- Users can generate code to github repo.
+- Users shall able to  can generate project to github repository.
 - One key click to deploy samples on Azure/Github.
 
------
+## Features for Developers
+- The Azure Spring Initializr is configurable.
+  - It can configure to add some default dependencies. 
+  - It can add configurable profile or template.
+  - The UI's theme, the logo's url, position, etc are configurable.
+
+## Non-customer Facing Features
+- Track the data usage: 
+  - PV
+  - UV
+  - Selected options on page: dependencies, java versions, spring boot versions 
+  - etc
+- Show data on BI dashboard.
 
 ## Features Backlog
 - The initializr can be integrated into ASC in Portal.
+
 
 
 ## Open Question
