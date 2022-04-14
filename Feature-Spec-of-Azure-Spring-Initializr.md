@@ -34,20 +34,24 @@ Provide an Azure specific initializr service for our spring customers with more 
 
 
 #### Non-customer Facing Features
-- Track the usage date: PV, UV, selected options on page: libraries,java versions, spring boot versions etc and show data in BI.
+- Track the data usage: 
+  - PV
+  - UV
+  - Selected options on page: dependencies, java versions, spring boot versions 
+  - etc
+- Show data on BI dashboard.
 
 
 ### MileStone-02: Configure Sample
 
 #### Goal
-Customers can generate code with pre-defined sample codes.
+Users can generate code with pre-defined sample codes.
 
 #### Features
 - User shall able to select archetype of projects.
 - User shall able to select samples with selected dependencies.
 - User shall able to generate, explorer, download project with sample codes.
 - The generated codes can be a single or multiple modules maven project.
-
 
 
 ### MileStone-03: Generate Resource
