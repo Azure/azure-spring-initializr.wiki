@@ -5,8 +5,8 @@ So we decide to leverage the opensource projects to customize Spring Initializr 
 
 ## Goal
 
-Provide an one-stop, feature-rich user experience Spring initializr.
-- Users can generate project with dependencies, documents, sample codes, Azure resources.
+Provide an one-stop, feature-rich Spring initializr.
+- Users can generate project with dependencies, sample codes, Azure resources and documents.
 - Users can deploy the project on Azure with one click.
 
 ## Target Users
@@ -66,16 +66,17 @@ Users shall able to generate project with selected configuration in github repos
 ## Goals for Developers
 - Developers can deploy and access service in their on-premise environment.
 - Developers can customize the Azure Spring Initializr
-  - Developers can configure to add some default dependencies. 
-  - Developers can add configurable profile or template.
+  - Developers can configure to add more dependencies. 
+  - Developers can add configurable template.
+    - Users shall generate project base on default configured template.
   - Developers can configure the UI's theme, the logo's url, position.
+
 
 ## Non-customer Facing Goals
 - Track the data usage: 
   - PV
   - UV
-  - Selected options on page: dependencies, java versions, spring boot versions 
-  - etc
+  - Selected options on page: dependencies, java versions, spring boot versions, samples, resources, etc.
 - Show data on BI dashboard.
 - Make all other docs link to this Azure Spring initializr instead of Spring initializr.
 
