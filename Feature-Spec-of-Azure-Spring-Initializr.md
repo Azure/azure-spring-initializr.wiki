@@ -43,8 +43,10 @@ Provide an Azure specific initializr service for our spring customers with more 
 Customers can generate code with pre-defined sample codes.
 
 #### Features
-- Provide sample option for selected dependencies.
-- Generate, explorer, download project with sample codes.
+- User shall able to select archetype of projects.
+- User shall able to select samples with selected dependencies.
+- User shall able to generate, explorer, download project with sample codes.
+- The generated codes can be a single or multiple modules maven project.
 
 
 
