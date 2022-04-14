@@ -10,8 +10,8 @@ Provide developers with the best user experience, allowing them to select the re
 
 ### Target Users
 We target two kinds of users:
-- Users who use the online service just like https://start.spring.io/, in this doc called Users.
-- Users who use the libraries we provide, configure and deploy the service by themself, in this doc called Developers.
+- Users who use the online service just like https://start.spring.io/.
+- Developers who use the libraries we provide to configure and deploy the service.
 
 ### MileStone-01: Spring initlizr dependencies
 
