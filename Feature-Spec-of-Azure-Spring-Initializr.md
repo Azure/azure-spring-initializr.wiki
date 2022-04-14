@@ -56,8 +56,8 @@ Customers can generate code with pre-defined sample codes.
 Users can generate project with selected resource.
 
 #### Features
-- Provide Resource option for selected sample.
-- Generate, explorer, download project with terraform scripts.
+- Users can select resources to run samples.
+- Users can generate, explorer, download project contains terraform scripts.
 - Provide readme with steps on running samples.
 
 
@@ -77,5 +77,7 @@ Selected configuration with sample code and resources can run directly on Azure 
 
 
 ## Open Question
+- Is resource options is related with Samples(Dependencies) or not?
+
 
 
