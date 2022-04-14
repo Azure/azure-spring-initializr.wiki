@@ -70,6 +70,7 @@ Users shall able to generate project with selected configuration in github repos
   - Developers can add configurable template.
     - Users shall generate project base on default configured template.
   - Developers can configure the UI's theme, the logo's url, position.
+  - Developers can configure their own sample codes.
 
 
 ## Non-customer Facing Goals
