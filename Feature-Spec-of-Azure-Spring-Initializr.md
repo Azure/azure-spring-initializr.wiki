@@ -5,72 +5,71 @@ So we decide to leverage the opensource projects to customize Spring Initializr 
 
 ## Goal
 
-Provide an one-stop, feature-rich Spring initializr.
+Provide an one-stop, feature-rich Spring initializr for Azure Spring developers.
 - Users can generate project with dependencies, sample codes, Azure resources and documents.
 - Users can deploy the project on Azure with one click.
 
 ## Target Users
 We target two kinds of users:
 - Users who use the online service just like https://start.spring.io/.
-- Developers who use the libraries we provide to configure and deploy the service.
+- Developers who use the libraries to configure and deploy the service.
 
 ## Goals for Users
 
-### MileStone-01: Spring initlizr dependencies
+### MileStone-01: Azure Spring Initlizr Dependencies
 
 #### Goal
-Provide an Azure specific initializr service for our spring customers with more features. All microsoft spring customers should target this initializr instead of spring initializr.
+Provide an Azure specific initializr service for our Spring customers with more features. All microsoft Spring customers should target this initializr instead of Spring initializr.
 
 #### Features
-- Users shall able to visit the initializr by an URL.
-- Users shall able to generate, explore, download and share project.
-- Users shall able to add any library of Spring Cloud Azure as dependency.
-- Users shall able to add any library supported by https://start.spring.io/, by default user shall see a dependeny list which Azure ones are on the top.
-- Users shall able to see a combination of Spring Boot and Java versions which are supported by Azure.
+- Users shall be able to visit the initializr by an URL.
+- Users shall be able to generate, explore, download and share project.
+- Users shall be able to add any library of Spring Cloud Azure as dependency.
+- Users shall be able to add any library supported by https://start.spring.io/, by default user shall see a dependeny list which Azure ones are on the top.
+- Users shall be able to see a combination of Spring Boot and Java versions which are supported by Azure.
 - Users shall experience a consistent UI style with Azure Portal.
-- Users shall able to use Azure Spring initializr within Visual Studio Code for Java. 
+- Users shall be able to use Azure Spring initializr within Visual Studio Code for Java. 
 
 
-### MileStone-02: Configure Sample
-
-#### Goal
-Users shall able to generate code with pre-defined sample codes.
-
-#### Features
-- Users shall able to select archetype of projects.
-- Users shall able to select samples with selected dependencies.
-- Users shall able to generate, explore, download project with sample codes.
-- The generated codes can be a single or multiple modules maven project.
-
-
-### MileStone-03: Generate Resource
+### MileStone-02: Generate Samples
 
 #### Goal
-Users shall able to generate project with selected resource.
+Users shall be able to generate code with pre-defined sample codes.
 
 #### Features
-- Users shall able to select resources required to run samples.
-- Users shall able togenerate, explore, download project contains terraform resource scripts.
-- Users shall able to provision resources by following the document in the genereated project.
+- Users shall be able to select archetype of projects.
+- Users shall be able to select samples related with selected dependencies.
+- Users shall be able to generate, explore, download project contains sample codes.
+- The generated project can be a single or multiple modules maven project.
+
+
+### MileStone-03: Generate Resources
+
+#### Goal
+Users shall be able to generate project contains selected resources.
+
+#### Features
+- Users shall be able to select resources related with selected dependencies.
+- Users shall be able to generate, explore, download project contains terraform resource scripts.
+- Users shall be able to provision resources by following the document in the genereated project.
 
 
 ### MileStone-04: Deployment on Azure
 
 #### Goal
-Users shall able to generate project with selected configuration in github repository and deploy the project on Azure.
+Users shall be able to generate project with selected configuration in github repository and deploy the project on Azure.
 
 #### Features
-- Users shall able to generate project to github repository.
-- One key click to deploy samples on Azure/Github.
+- Users shall be able to generate project to github repository.
+- Users shall be able to deploy project on Azure.
 
 ## Goals for Developers
 - Developers can deploy and access service in their on-premise environment.
 - Developers can customize the Azure Spring Initializr
   - Developers can configure to add more dependencies. 
   - Developers can add configurable template.
-    - Users shall generate project base on default configured template.
+    - Users shall be able to generate project base on default configured template.
   - Developers can configure the UI's theme, the logo's url, position.
-  - Developers can configure their own sample codes.
 
 
 ## Non-customer Facing Goals
@@ -89,6 +88,6 @@ Users shall able to generate project with selected configuration in github repos
 
 ## Open Question
 - Is resource options related with Samples(Dependencies) or not?
-
+- Do we need to support the feature of tanzu accelerators?
 
 
