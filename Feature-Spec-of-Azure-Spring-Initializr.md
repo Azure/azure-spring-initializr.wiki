@@ -48,6 +48,9 @@ Users shall be able to generate code with pre-defined sample codes.
     - A sample to demonstrate basic usage of Key Vaults.
 - Users shall be able to generate, explore, download project contains sample codes.
 - The generated project can be a single or multiple modules project.
+- Users shall be able to generate project to github repository. 
+    - Users shall be able to the generate project to a new github repository. 
+    - Users shall be able to the generate project to an existing github repository.
 
 
 ### Milestone-03: Generate Resources
@@ -73,15 +76,14 @@ Users shall be able to generate project contains selected resources.
 Users shall be able to generate project with selected configuration in github repository and deploy the project on Azure.
 
 #### Features
-- Users shall be able to generate project to github repository. 
-    - Users shall be able to the generate project to a new github repository. 
-    - Users shall be able to the generate project to an existing github repository.
 - Users shall be able to deploy project on Azure.
 
 ## Goals for Developers
 - Developers can deploy and access service in their on-premise environment.
 - Developers can customize the Azure Spring Initializr
   - Developers can configure to add more dependencies. 
+  - Developers can configure archetypes and samples.
+  - Developers can configure repository to host generated project such as Github and Bitbucket. 
   - Developers can add configurable template.
     - Users shall be able to generate project base on default configured template.
   - Developers can configure the UI's theme, the logo's url, position.
