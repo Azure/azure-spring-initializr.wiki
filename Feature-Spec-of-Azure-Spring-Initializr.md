@@ -1,5 +1,3 @@
-
-
 ## Problem
 Getting started is a key driver in product adoption. Development and deployment of cloud-native applications rely on many cloud-based resources, to start a Spring project using Spring Cloud Azure libraries, developers need to first go to the Spring Initializr, after that developers also need to write their own code, create resources, configure parameters, debug and deploy applications.In addition, not all Spring Cloud Azure libraries are discoverable from the Spring Initializr .
 So we decide to leverage the opensource projects to customize Spring Initializr for Azure.
@@ -23,11 +21,12 @@ We target two kinds of users:
 Provide an Azure specific initializr service for our Spring customers with more features. All microsoft Spring customers should target this initializr instead of Spring initializr.
 
 #### Features
+
 - Users shall be able to visit the initializr by an URL.
 - Users shall be able to generate, explore, download and share project.
-- Users shall be able to add any library of Spring Cloud Azure as dependency.
+- Users shall be able to add Spring Cloud Azure libraries as dependencies base on scenarios.
 - Users shall be able to add any library supported by https://start.spring.io/, by default user shall see a dependeny list which Azure ones are on the top.
-- Users shall be able to see a combination of Spring Boot and Java versions which are supported by Azure.
+- Users shall be able to select up-to-date Spring Boot and Java versions which are supported by Azure.
 - Users shall experience a consistent UI style with Azure Portal.
 - Users shall be able to use Azure Spring initializr within Visual Studio Code for Java. 
 
@@ -41,7 +40,7 @@ Users shall be able to generate code with pre-defined sample codes.
 - Users shall be able to select archetype of projects.
 - Users shall be able to select samples related with selected dependencies.
 - Users shall be able to generate, explore, download project contains sample codes.
-- The generated project can be a single or multiple modules maven project.
+- The generated project can be a single or multiple modules project.
 
 
 ### Milestone-03: Generate Resources
@@ -61,7 +60,9 @@ Users shall be able to generate project contains selected resources.
 Users shall be able to generate project with selected configuration in github repository and deploy the project on Azure.
 
 #### Features
-- Users shall be able to generate project to github repository.
+- Users shall be able to generate project to github repository. 
+    - Users shall be able to the generate project to a new github repository. 
+    - Users shall be able to the generate project to an existing github repository.
 - Users shall be able to deploy project on Azure.
 
 ## Goals for Developers
@@ -80,19 +81,3 @@ Users shall be able to generate project with selected configuration in github re
   - Selected options on page: dependencies, java versions, spring boot versions, samples, resources, etc.
 - Show data on BI dashboard.
 - Make all other docs link to this Azure Spring initializr instead of Spring initializr.
-
-
-## Features Backlog
-- The initializr can be integrated into ASC in Portal.
-
-
-
-## Open Question
-- Is resource options related with Samples(Dependencies) or not?
-- Do we need to support the feature of tanzu accelerators?
-- From Milestone2, do we need to do frontend and backend separation?
-- 
-
-
-
-
