@@ -1,0 +1,1 @@
+Design Spec of Azure Spring Initializr
