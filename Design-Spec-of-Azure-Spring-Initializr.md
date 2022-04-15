@@ -1,8 +1,8 @@
 ### Open Questions about Design Spec to discuss with PM
 
 Open questions 
-- What's the name of product
-- What's the domain
+- What's the name of product.
+- What's the domain.
 - Where to host.
     - Host in Azue Service or others?
     - Which tenant to host.
@@ -21,4 +21,3 @@ Open questions
 - Option1: application listener, send message to eventhub, to kusto;
 - Option2: application listener, log, to kusto;
 - ...
-
