@@ -1,4 +1,5 @@
 
+
 ## Problem
 Getting started is a key driver in product adoption. Development and deployment of cloud-native applications rely on many cloud-based resources, to start a Spring project using Spring Cloud Azure libraries, developers need to first go to the Spring Initializr, after that developers also need to write their own code, create resources, configure parameters, debug and deploy applications.In addition, not all Spring Cloud Azure libraries are discoverable from the Spring Initializr .
 So we decide to leverage the opensource projects to customize Spring Initializr for Azure.
@@ -16,7 +17,7 @@ We target two kinds of users:
 
 ## Goals for Users
 
-### MileStone-01: Azure Spring Initlizr Dependencies
+### Milestone-01: Azure Spring Initlizr Dependencies
 
 #### Goal
 Provide an Azure specific initializr service for our Spring customers with more features. All microsoft Spring customers should target this initializr instead of Spring initializr.
@@ -31,7 +32,7 @@ Provide an Azure specific initializr service for our Spring customers with more 
 - Users shall be able to use Azure Spring initializr within Visual Studio Code for Java. 
 
 
-### MileStone-02: Generate Samples
+### Milestone-02: Generate Samples
 
 #### Goal
 Users shall be able to generate code with pre-defined sample codes.
@@ -43,7 +44,7 @@ Users shall be able to generate code with pre-defined sample codes.
 - The generated project can be a single or multiple modules maven project.
 
 
-### MileStone-03: Generate Resources
+### Milestone-03: Generate Resources
 
 #### Goal
 Users shall be able to generate project contains selected resources.
@@ -54,7 +55,7 @@ Users shall be able to generate project contains selected resources.
 - Users shall be able to provision resources by following the document in the genereated project.
 
 
-### MileStone-04: Deployment on Azure
+### Milestone-04: Deployment on Azure
 
 #### Goal
 Users shall be able to generate project with selected configuration in github repository and deploy the project on Azure.
@@ -89,5 +90,9 @@ Users shall be able to generate project with selected configuration in github re
 ## Open Question
 - Is resource options related with Samples(Dependencies) or not?
 - Do we need to support the feature of tanzu accelerators?
+- From Milestone2, do we need to do frontend and backend separation?
+- 
+
+
 
 
