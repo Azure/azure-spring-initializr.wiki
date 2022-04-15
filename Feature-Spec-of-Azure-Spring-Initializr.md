@@ -37,8 +37,15 @@ Provide an Azure specific initializr service for our Spring customers with more 
 Users shall be able to generate code with pre-defined sample codes.
 
 #### Features
-- Users shall be able to select archetype of projects.
+- Users shall be able to select archetype of projects. Possible archetypes shows below:
+  - MVC
+  - Layered 
+  - Serverless
+  - Reactive 
+  - Event-driven
 - Users shall be able to select samples related with selected dependencies.
+    - A sample to demonstrate basic usage of Azure Storage Blob.
+    - A sample to demonstrate basic usage of Key Vaults.
 - Users shall be able to generate, explore, download project contains sample codes.
 - The generated project can be a single or multiple modules project.
 
@@ -49,7 +56,13 @@ Users shall be able to generate code with pre-defined sample codes.
 Users shall be able to generate project contains selected resources.
 
 #### Features
-- Users shall be able to select resources related with selected dependencies.
+- Users shall be able to select resources related with selected dependencies. Some resources are listed below:
+  - Event Hubs
+  - Service Bus
+  - Key Vaults
+  - Storage Blob
+  - Cosmos DB
+  - Azure Spring Cloud
 - Users shall be able to generate, explore, download project contains terraform resource scripts.
 - Users shall be able to provision resources by following the document in the genereated project.
 
@@ -81,3 +94,4 @@ Users shall be able to generate project with selected configuration in github re
   - Selected options on page: dependencies, java versions, spring boot versions, samples, resources, etc.
 - Show data on BI dashboard.
 - Make all other docs link to this Azure Spring initializr instead of Spring initializr.
+
